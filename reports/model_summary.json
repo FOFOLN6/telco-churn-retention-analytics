@@ -1,0 +1,8 @@
+{
+  "chosen_model": "Logistic regression",
+  "threshold": 0.32,
+  "test_roc_auc": 0.842,
+  "test_recall_at_threshold": 0.7299,
+  "test_precision_at_threshold": 0.5332,
+  "top20_share_of_leavers": 0.4973
+}
